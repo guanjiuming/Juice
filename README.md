@@ -1,8 +1,8 @@
-![Juice · Save it once. Find it again.](media/cover.png)
+![Juice · 让每一次心动都有迹可循](media/juice-hero.png)
 
 # Juice for Mac
 
-用 Juice 整理参考图，标记喜欢的细节，再从收藏里找下一张灵感图。
+Juice 是一款为设计师打造的 Mac 素材库。收藏网页上的参考图，圈出打动你的细节，再用这些收藏寻找相似的作品。
 
 **[下载 Juice 1.0.91 · macOS 通用安装包](https://github.com/guanjiuming/Juice/releases/download/v1.0.91/Juice-1.0.91-macOS-Universal.pkg)**　[所有版本](https://github.com/guanjiuming/Juice/releases)　[反馈问题](https://github.com/guanjiuming/Juice/issues)
 
@@ -11,12 +11,28 @@
 > [!IMPORTANT]
 > 这是公开试用版。应用只有本机签名，安装包未签名，尚未通过 Apple 公证。macOS 可能阻止安装或打开。请确认下载来源并核对[文件校验值](https://github.com/guanjiuming/Juice/releases/download/v1.0.91/SHA256SUMS.txt)，无需关闭系统安全保护。
 
-## 从一张参考图开始
+## 让每一次心动都有迹可循
 
-1. **收集**　把本地图片拖进图库，或在浏览器里右键保存图片、GIF 和 MP4。遇到相似图片时，可以对比后决定保留哪一张。
-2. **整理**　框选多张图片，拖到左侧文件夹里。用标签、颜色和关键词找回素材。
-3. **标记**　右键打开「审美标记」，圈出喜欢的区域，写下原因。例如，截取徽章的边缘，记下「暗底上的金属高光」。
-4. **找相似图**　在「每日推荐 → 偏好设置」指定参考文件夹，按需连接花瓣、Pinterest 或 Behance。也可以右键单张图片，在浏览器里以图搜图。
+<table>
+<tr>
+<td width="39%"><a href="media/juice-poster.png"><img src="media/juice-poster.png" alt="Juice 宣传海报，玻璃花瓣上的光影被框选并标记"></a></td>
+<td valign="middle">
+
+### 留下喜欢的理由
+
+看到一张蓝色花朵海报，你想留住的也许只是花瓣边缘那道透亮的光。右键打开「审美标记」，圈出那一小块，写下「玻璃边缘的高光」。
+
+### 下次需要时，找得到
+
+从网页右键保存图片、GIF 和 MP4，或直接拖进图库。框选多张素材拖到左侧文件夹，用标签、颜色和关键词找回它们。
+
+### 从收藏里，找到下一张
+
+在「每日推荐」里选定参考文件夹，从花瓣、Pinterest 和 Behance 发现相似设计。想沿着某张图继续找，也可以右键在浏览器里以图搜图。
+
+</td>
+</tr>
+</table>
 
 ## 安装和网页采集
 
